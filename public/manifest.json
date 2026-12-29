@@ -1,0 +1,23 @@
+{
+  "name": "Sondhani SZMC — Blood Donation Platform",
+  "short_name": "Sondhani SZMC",
+  "description": "Exclusive blood donor network, emergency request platform, and digital identity for Sondhani, Shaheed Ziaur Rahman Medical College (SZMC), Bogura.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F5F1",
+  "theme_color": "#761D32",
+  "icons": [
+    {
+      "src": "/assets/aistudio/298939978_5600812753282462_3981720247771120406_n_d163f7dd.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/aistudio/298939978_5600812753282462_3981720247771120406_n_d163f7dd.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
